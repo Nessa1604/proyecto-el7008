@@ -11,8 +11,6 @@ venv/
 # Datos (viven en Google Drive, no en el repo)
 data/
 datasets/
-*.heic
-*.HEIC
 
 # Modelos y pesos
 *.pt

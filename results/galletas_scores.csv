@@ -1,0 +1,118 @@
+config,archivo,tipo,score
+WRN-50 224px,test/crater/000.png,crater,1.4297638
+WRN-50 224px,test/crater/001.png,crater,1.5989175
+WRN-50 224px,test/crater/002.png,crater,1.7071759
+WRN-50 224px,test/crater/003.png,crater,1.4432788
+WRN-50 224px,test/crater/004.png,crater,1.3976071
+WRN-50 224px,test/crater/005.png,crater,1.378093
+WRN-50 224px,test/good/000.png,good,1.383178
+WRN-50 224px,test/good/001.png,good,1.4023637
+WRN-50 224px,test/good/002.png,good,1.3754047
+WRN-50 224px,test/good/003.png,good,1.4356451
+WRN-50 224px,test/good/004.png,good,1.4258572
+WRN-50 224px,test/good/005.png,good,1.3558764
+WRN-50 224px,test/good/006.png,good,1.3660072
+WRN-50 224px,test/good/007.png,good,1.4092833
+WRN-50 224px,test/good/008.png,good,1.4514289
+WRN-50 224px,test/good/009.png,good,1.4148412
+WRN-50 224px,test/good/010.png,good,1.3747243
+WRN-50 224px,test/good/011.png,good,1.5196764
+WRN-50 224px,test/good/012.png,good,1.3527418
+WRN-50 224px,test/good/013.png,good,1.5394171
+WRN-50 224px,test/good/014.png,good,1.373119
+WRN-50 224px,test/manchada/000.png,manchada,2.417395
+WRN-50 224px,test/manchada/001.png,manchada,1.9478619
+WRN-50 224px,test/manchada/002.png,manchada,2.0066588
+WRN-50 224px,test/manchada/003.png,manchada,1.909322
+WRN-50 224px,test/manchada/004.png,manchada,1.8896382
+WRN-50 224px,test/manchada/005.png,manchada,2.0606453
+WRN-50 224px,test/mordida/000.png,mordida,1.845705
+WRN-50 224px,test/mordida/001.png,mordida,2.2696736
+WRN-50 224px,test/mordida/002.png,mordida,1.8359501
+WRN-50 224px,test/mordida/003.png,mordida,1.9184086
+WRN-50 224px,test/mordida/004.png,mordida,2.1322818
+WRN-50 224px,test/mordida/005.png,mordida,1.8085687
+WRN-50 224px,test/rota/000.png,rota,1.4395747
+WRN-50 224px,test/rota/001.png,rota,1.3985051
+WRN-50 224px,test/rota/002.png,rota,1.6389427
+WRN-50 224px,test/rota/003.png,rota,1.2807729
+WRN-50 224px,test/rota/004.png,rota,1.5573506
+WRN-50 224px,test/rota/005.png,rota,1.4422928
+DINOv2 7+11 224px,test/crater/000.png,crater,52.73594665527344
+DINOv2 7+11 224px,test/crater/001.png,crater,55.09266662597656
+DINOv2 7+11 224px,test/crater/002.png,crater,63.16539001464844
+DINOv2 7+11 224px,test/crater/003.png,crater,52.127925872802734
+DINOv2 7+11 224px,test/crater/004.png,crater,49.27909469604492
+DINOv2 7+11 224px,test/crater/005.png,crater,50.058624267578125
+DINOv2 7+11 224px,test/good/000.png,good,40.48407745361328
+DINOv2 7+11 224px,test/good/001.png,good,39.8398551940918
+DINOv2 7+11 224px,test/good/002.png,good,44.85699844360352
+DINOv2 7+11 224px,test/good/003.png,good,45.9009895324707
+DINOv2 7+11 224px,test/good/004.png,good,40.08943176269531
+DINOv2 7+11 224px,test/good/005.png,good,43.24513244628906
+DINOv2 7+11 224px,test/good/006.png,good,40.93485641479492
+DINOv2 7+11 224px,test/good/007.png,good,39.14577865600586
+DINOv2 7+11 224px,test/good/008.png,good,42.26365661621094
+DINOv2 7+11 224px,test/good/009.png,good,42.85685348510742
+DINOv2 7+11 224px,test/good/010.png,good,40.09246063232422
+DINOv2 7+11 224px,test/good/011.png,good,48.65253829956055
+DINOv2 7+11 224px,test/good/012.png,good,45.03821563720703
+DINOv2 7+11 224px,test/good/013.png,good,44.810848236083984
+DINOv2 7+11 224px,test/good/014.png,good,42.261993408203125
+DINOv2 7+11 224px,test/manchada/000.png,manchada,71.01641845703125
+DINOv2 7+11 224px,test/manchada/001.png,manchada,54.97566986083984
+DINOv2 7+11 224px,test/manchada/002.png,manchada,62.32109451293945
+DINOv2 7+11 224px,test/manchada/003.png,manchada,57.23930358886719
+DINOv2 7+11 224px,test/manchada/004.png,manchada,55.74033737182617
+DINOv2 7+11 224px,test/manchada/005.png,manchada,57.11629486083984
+DINOv2 7+11 224px,test/mordida/000.png,mordida,51.92886734008789
+DINOv2 7+11 224px,test/mordida/001.png,mordida,54.644962310791016
+DINOv2 7+11 224px,test/mordida/002.png,mordida,52.13461685180664
+DINOv2 7+11 224px,test/mordida/003.png,mordida,56.4283332824707
+DINOv2 7+11 224px,test/mordida/004.png,mordida,55.53803253173828
+DINOv2 7+11 224px,test/mordida/005.png,mordida,47.62712097167969
+DINOv2 7+11 224px,test/rota/000.png,rota,49.41540145874024
+DINOv2 7+11 224px,test/rota/001.png,rota,53.080604553222656
+DINOv2 7+11 224px,test/rota/002.png,rota,63.86739730834961
+DINOv2 7+11 224px,test/rota/003.png,rota,50.6968879699707
+DINOv2 7+11 224px,test/rota/004.png,rota,57.69895935058594
+DINOv2 7+11 224px,test/rota/005.png,rota,54.40581512451172
+DINOv2 7+11 448px,test/crater/000.png,crater,53.560020446777344
+DINOv2 7+11 448px,test/crater/001.png,crater,53.27212142944336
+DINOv2 7+11 448px,test/crater/002.png,crater,61.19205856323242
+DINOv2 7+11 448px,test/crater/003.png,crater,59.570899963378906
+DINOv2 7+11 448px,test/crater/004.png,crater,52.321510314941406
+DINOv2 7+11 448px,test/crater/005.png,crater,54.26605224609375
+DINOv2 7+11 448px,test/good/000.png,good,46.84528350830078
+DINOv2 7+11 448px,test/good/001.png,good,44.04774856567383
+DINOv2 7+11 448px,test/good/002.png,good,46.93276596069336
+DINOv2 7+11 448px,test/good/003.png,good,42.661991119384766
+DINOv2 7+11 448px,test/good/004.png,good,44.96828842163086
+DINOv2 7+11 448px,test/good/005.png,good,42.76116943359375
+DINOv2 7+11 448px,test/good/006.png,good,43.77594757080078
+DINOv2 7+11 448px,test/good/007.png,good,43.462223052978516
+DINOv2 7+11 448px,test/good/008.png,good,45.741249084472656
+DINOv2 7+11 448px,test/good/009.png,good,43.7767219543457
+DINOv2 7+11 448px,test/good/010.png,good,42.83082962036133
+DINOv2 7+11 448px,test/good/011.png,good,47.216339111328125
+DINOv2 7+11 448px,test/good/012.png,good,42.6319694519043
+DINOv2 7+11 448px,test/good/013.png,good,51.64108657836914
+DINOv2 7+11 448px,test/good/014.png,good,46.17105484008789
+DINOv2 7+11 448px,test/manchada/000.png,manchada,74.4490966796875
+DINOv2 7+11 448px,test/manchada/001.png,manchada,58.00161361694336
+DINOv2 7+11 448px,test/manchada/002.png,manchada,62.40728759765625
+DINOv2 7+11 448px,test/manchada/003.png,manchada,58.75755310058594
+DINOv2 7+11 448px,test/manchada/004.png,manchada,60.57612991333008
+DINOv2 7+11 448px,test/manchada/005.png,manchada,60.13637924194336
+DINOv2 7+11 448px,test/mordida/000.png,mordida,54.402469635009766
+DINOv2 7+11 448px,test/mordida/001.png,mordida,57.82075881958008
+DINOv2 7+11 448px,test/mordida/002.png,mordida,52.4382438659668
+DINOv2 7+11 448px,test/mordida/003.png,mordida,58.2025146484375
+DINOv2 7+11 448px,test/mordida/004.png,mordida,61.68284225463867
+DINOv2 7+11 448px,test/mordida/005.png,mordida,47.97519302368164
+DINOv2 7+11 448px,test/rota/000.png,rota,58.725826263427734
+DINOv2 7+11 448px,test/rota/001.png,rota,55.774696350097656
+DINOv2 7+11 448px,test/rota/002.png,rota,62.7750129699707
+DINOv2 7+11 448px,test/rota/003.png,rota,59.31992721557617
+DINOv2 7+11 448px,test/rota/004.png,rota,62.43910598754883
+DINOv2 7+11 448px,test/rota/005.png,rota,57.805992126464844

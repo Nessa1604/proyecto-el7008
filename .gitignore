@@ -1,0 +1,31 @@
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos y claves
+.venv/
+venv/
+.env
+
+# Datos (viven en Google Drive, no en el repo)
+data/
+datasets/
+*.heic
+*.HEIC
+
+# Modelos y pesos
+*.pt
+*.pth
+*.ckpt
+lightning_logs/
+
+# Comprimidos (p. ej. MVTec)
+*.tar
+*.tar.xz
+*.tar.gz
+*.zip
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
